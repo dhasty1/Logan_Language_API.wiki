@@ -7,11 +7,11 @@ Please see the Wiki [doc](https://github.com/dhasty1/Logan_Language_API/wiki/Gen
 
 ### For Developers
 
-[Logan-Language-API-for-Developers](https://github.com/dhasty1/Logan_Language_API/wiki/%5BDevelopers%5D-Logan-Language-API-for-Developers)
+[Logan Language API for Developers](https://github.com/dhasty1/Logan_Language_API/wiki/%5BDevelopers%5D-Logan-Language-API-for-Developers)
 
 ### For Business
 
-[Leveraging--Logan-Language-API-for-Business-Professionals-and-Stakeholders](https://github.com/dhasty1/Logan_Language_API/wiki/%5BBusiness%5D-Leveraging--Logan-Language-API-for-Business-Professionals-and-Stakeholders)
+[Leveraging Logan Language API for Business Professionals and Stakeholders](https://github.com/dhasty1/Logan_Language_API/wiki/%5BBusiness%5D-Leveraging--Logan-Language-API-for-Business-Professionals-and-Stakeholders)
 
 ### For Architects
 
