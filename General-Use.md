@@ -4,7 +4,7 @@
 
 The Logan Language API sentiment analysis feature, also known as opinion mining, is a natural language processing (NLP) technique that involves determining and categorizing the sentiment expressed in a piece of text, such as a review, comment, or social media post. The goal of sentiment analysis is to understand the subjective tone conveyed in the text and classify it as positive, negative, neutral, or mixed.
 
-Passing text into this endpoint is fairly straightforward. A successful call to this endpoint will require an array of objects in JSON format. Each JSON object will need an id, text, and an optional specified language. An example is shown below:
+Passing text into this endpoint is fairly straightforward. A successful call to this endpoint will require an array of objects in JSON format. Each JSON object will need an id, text, and an optional specified language [code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). An example is shown below:
 
 <img width="1011" alt="Screenshot 2023-12-10 at 9 28 13 PM" src="https://github.com/dhasty1/Logan_Language_API/assets/112661384/b70c9fd2-9bfa-4e79-900a-2d3085d99897">
 
@@ -104,7 +104,7 @@ The API will use the power of Microsoft's Azure AI Language tool to determine th
 
 The Logan Language API Named Entity Recognition (NER) feature is a natural language processing (NLP) technique that focuses on identifying and classifying entities, such as names of people, organizations, locations, dates, and other specific types of entities, within a given text. The primary objective of NER is to extract structured information from unstructured text data by recognizing and categorizing these entities.
 
-Passing text into this endpoint is fairly straightforward. A successful call to this endpoint will require an array of objects in JSON format. Each JSON object will need an id, text, and an optional specified language. An example is shown below:
+Passing text into this endpoint is fairly straightforward. A successful call to this endpoint will require an array of objects in JSON format. Each JSON object will need an id, text, and an optional specified language [code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). An example is shown below:
 
 <img width="643" alt="Screenshot 2023-12-10 at 9 38 59 PM" src="https://github.com/dhasty1/Logan_Language_API/assets/112661384/bb3ba2c3-1c00-49ec-b4a7-40449c264db8">
 
