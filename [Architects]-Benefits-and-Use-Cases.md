@@ -1,5 +1,3 @@
-# Benefits and use cases of using Logan Language API for System Integrators and Architects
-
 ## Introduction
 
 As organizations strive to enhance their applications with advanced language processing capabilities, Logan Language API emerges as a powerful solution for system integrators and architects. This document explores the key benefits of incorporating Logan Language API endpoints into your systems.
