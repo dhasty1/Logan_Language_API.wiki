@@ -10,7 +10,7 @@ Logan Language API offers a wide range of language processing capabilities, incl
 
 ### 2. **Ease of Integration**
 
-The API is designed for easy integration into applications, with straightforward RESTful endpoints and SDKs for popular programming languages. Developers can quickly integrate advanced language processing without the need for extensive development efforts.
+The API is designed for easy integration into applications, with straightforward RESTful endpoints for popular programming languages. Developers can quickly integrate advanced language processing without the need for extensive development efforts.
 
 ### 3. **Scalability and Reliability**
 
